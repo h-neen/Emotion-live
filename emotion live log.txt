@@ -1,0 +1,866 @@
+
+(base) C:\Users\hanee>conda clean --all -y
+Will remove 3 (1.3 MB) tarball(s).
+Will remove 1 index cache(s).
+Will remove 5 (52.5 MB) package(s).
+There are no tempfile(s) to remove.
+There are no logfile(s) to remove.
+
+(base) C:\Users\hanee>conda create -n emotive_live python=3.10 -y
+3 channel Terms of Service accepted
+Channels:
+ - defaults
+Platform: win-64
+Collecting package metadata (repodata.json): done
+Solving environment: done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 26.1.1
+    latest version: 26.3.2
+
+Please update conda by running
+
+    $ conda update -n base -c defaults conda
+
+
+
+## Package Plan ##
+
+  environment location: C:\Users\hanee\miniconda3\envs\emotive_live
+
+  added / updated specs:
+    - python=3.10
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    packaging-26.0             |  py310haa95532_0         166 KB
+    python-3.10.20             |       h1044e36_0        15.5 MB
+    setuptools-82.0.1          |  py310haa95532_0         1.2 MB
+    vc-14.3                    |      h2df5915_10          19 KB
+    vs2015_runtime-14.44.35208 |      ha6b5a95_10          19 KB
+    wheel-0.46.3               |  py310haa95532_0          78 KB
+    ------------------------------------------------------------
+                                           Total:        17.0 MB
+
+The following NEW packages will be INSTALLED:
+
+  bzip2              pkgs/main/win-64::bzip2-1.0.8-h2bbff1b_6
+  ca-certificates    pkgs/main/win-64::ca-certificates-2026.3.19-haa95532_0
+  libexpat           pkgs/main/win-64::libexpat-2.7.5-hd7fb8db_0
+  libffi             pkgs/main/win-64::libffi-3.4.4-hd77b12b_1
+  libzlib            pkgs/main/win-64::libzlib-1.3.1-h02ab6af_0
+  openssl            pkgs/main/win-64::openssl-3.5.6-hbb43b14_0
+  packaging          pkgs/main/win-64::packaging-26.0-py310haa95532_0
+  pip                pkgs/main/noarch::pip-26.0.1-pyhc872135_1
+  python             pkgs/main/win-64::python-3.10.20-h1044e36_0
+  setuptools         pkgs/main/win-64::setuptools-82.0.1-py310haa95532_0
+  sqlite             pkgs/main/win-64::sqlite-3.51.2-hee5a0db_0
+  tk                 pkgs/main/win-64::tk-8.6.15-hf199647_0
+  tzdata             pkgs/main/noarch::tzdata-2026a-he532380_0
+  ucrt               pkgs/main/win-64::ucrt-10.0.22621.0-haa95532_0
+  vc                 pkgs/main/win-64::vc-14.3-h2df5915_10
+  vc14_runtime       pkgs/main/win-64::vc14_runtime-14.44.35208-h4927774_10
+  vs2015_runtime     pkgs/main/win-64::vs2015_runtime-14.44.35208-ha6b5a95_10
+  wheel              pkgs/main/win-64::wheel-0.46.3-py310haa95532_0
+  xz                 pkgs/main/win-64::xz-5.8.2-h53af0af_0
+  zlib               pkgs/main/win-64::zlib-1.3.1-h02ab6af_0
+
+
+
+Downloading and Extracting Packages:
+
+Preparing transaction: done
+Verifying transaction: done
+Executing transaction: done
+#
+# To activate this environment, use
+#
+#     $ conda activate emotive_live
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+
+(base) C:\Users\hanee>conda activate emotive_live
+
+(emotive_live) C:\Users\hanee>pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+Looking in indexes: https://download.pytorch.org/whl/cu121
+Collecting torch
+  Downloading https://download-r2.pytorch.org/whl/cu121/torch-2.5.1%2Bcu121-cp310-cp310-win_amd64.whl (2449.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 GB 4.9 MB/s  0:07:04
+Collecting torchvision
+  Downloading https://download-r2.pytorch.org/whl/cu121/torchvision-0.20.1%2Bcu121-cp310-cp310-win_amd64.whl (6.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.1/6.1 MB 7.3 MB/s  0:00:00
+Collecting torchaudio
+  Downloading https://download-r2.pytorch.org/whl/cu121/torchaudio-2.5.1%2Bcu121-cp310-cp310-win_amd64.whl (4.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 3.9 MB/s  0:00:01
+Collecting filelock (from torch)
+  Using cached filelock-3.25.2-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.8.0 (from torch)
+  Using cached https://download.pytorch.org/whl/typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting networkx (from torch)
+  Using cached networkx-3.4.2-py3-none-any.whl.metadata (6.3 kB)
+Collecting jinja2 (from torch)
+  Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch)
+  Using cached fsspec-2026.2.0-py3-none-any.whl.metadata (10 kB)
+Collecting sympy==1.13.1 (from torch)
+  Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting numpy (from torchvision)
+  Using cached numpy-2.2.6-cp310-cp310-win_amd64.whl.metadata (60 kB)
+Collecting pillow!=8.3.*,>=5.3.0 (from torchvision)
+  Using cached pillow-12.1.1-cp310-cp310-win_amd64.whl.metadata (9.0 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch)
+  Using cached https://download.pytorch.org/whl/markupsafe-3.0.3-cp310-cp310-win_amd64.whl.metadata (2.8 kB)
+Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 8.4 MB/s  0:00:00
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached pillow-12.1.1-cp310-cp310-win_amd64.whl (7.0 MB)
+Using cached https://download.pytorch.org/whl/typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Using cached filelock-3.25.2-py3-none-any.whl (26 kB)
+Using cached fsspec-2026.2.0-py3-none-any.whl (202 kB)
+Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached https://download.pytorch.org/whl/markupsafe-3.0.3-cp310-cp310-win_amd64.whl (15 kB)
+Using cached networkx-3.4.2-py3-none-any.whl (1.7 MB)
+Using cached numpy-2.2.6-cp310-cp310-win_amd64.whl (12.9 MB)
+Installing collected packages: mpmath, typing-extensions, sympy, pillow, numpy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch, torchvision, torchaudio
+Successfully installed MarkupSafe-3.0.3 filelock-3.25.2 fsspec-2026.2.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.4.2 numpy-2.2.6 pillow-12.1.1 sympy-1.13.1 torch-2.5.1+cu121 torchaudio-2.5.1+cu121 torchvision-0.20.1+cu121 typing-extensions-4.15.0
+
+(emotive_live) C:\Users\hanee>pip install -r requirements.txt
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'
+
+(emotive_live) C:\Users\hanee>cd project/emotive_live
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>pip install -r requirements.txt
+Requirement already satisfied: torch>=2.2.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from -r requirements.txt (line 7)) (2.5.1+cu121)
+Requirement already satisfied: torchvision>=0.17.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from -r requirements.txt (line 8)) (0.20.1+cu121)
+Collecting opencv-python>=4.9.0 (from -r requirements.txt (line 11))
+  Using cached opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting mediapipe>=0.10.9 (from -r requirements.txt (line 12))
+  Using cached mediapipe-0.10.33-py3-none-win_amd64.whl.metadata (9.8 kB)
+Collecting pyaudio>=0.2.14 (from -r requirements.txt (line 18))
+  Downloading PyAudio-0.2.14-cp310-cp310-win_amd64.whl.metadata (2.7 kB)
+Collecting sounddevice>=0.4.6 (from -r requirements.txt (line 19))
+  Using cached sounddevice-0.5.5-py3-none-win_amd64.whl.metadata (1.4 kB)
+Collecting faster-whisper>=1.0.0 (from -r requirements.txt (line 27))
+  Using cached faster_whisper-1.2.1-py3-none-any.whl.metadata (16 kB)
+Collecting requests>=2.31.0 (from -r requirements.txt (line 30))
+  Using cached requests-2.33.1-py3-none-any.whl.metadata (4.8 kB)
+Collecting kokoro>=0.9.2 (from -r requirements.txt (line 33))
+  Downloading kokoro-0.9.4-py3-none-any.whl.metadata (21 kB)
+Collecting pyyaml>=6.0.1 (from -r requirements.txt (line 37))
+  Using cached pyyaml-6.0.3-cp310-cp310-win_amd64.whl.metadata (2.4 kB)
+Requirement already satisfied: numpy>=1.26.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from -r requirements.txt (line 38)) (2.2.6)
+Collecting tqdm>=4.66.0 (from -r requirements.txt (line 39))
+  Downloading tqdm-4.67.3-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: filelock in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torch>=2.2.0->-r requirements.txt (line 7)) (3.25.2)
+Requirement already satisfied: typing-extensions>=4.8.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torch>=2.2.0->-r requirements.txt (line 7)) (4.15.0)
+Requirement already satisfied: networkx in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torch>=2.2.0->-r requirements.txt (line 7)) (3.4.2)
+Requirement already satisfied: jinja2 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torch>=2.2.0->-r requirements.txt (line 7)) (3.1.6)
+Requirement already satisfied: fsspec in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torch>=2.2.0->-r requirements.txt (line 7)) (2026.2.0)
+Requirement already satisfied: sympy==1.13.1 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torch>=2.2.0->-r requirements.txt (line 7)) (1.13.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from sympy==1.13.1->torch>=2.2.0->-r requirements.txt (line 7)) (1.3.0)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from torchvision>=0.17.0->-r requirements.txt (line 8)) (12.1.1)
+Collecting absl-py~=2.3 (from mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached absl_py-2.4.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting flatbuffers~=25.9 (from mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+Collecting opencv-contrib-python (from mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Downloading opencv_contrib_python-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting matplotlib (from mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Downloading matplotlib-3.10.8-cp310-cp310-win_amd64.whl.metadata (52 kB)
+Collecting cffi (from sounddevice>=0.4.6->-r requirements.txt (line 19))
+  Downloading cffi-2.0.0-cp310-cp310-win_amd64.whl.metadata (2.6 kB)
+Collecting ctranslate2<5,>=4.0 (from faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading ctranslate2-4.7.1-cp310-cp310-win_amd64.whl.metadata (10 kB)
+Collecting huggingface-hub>=0.21 (from faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading huggingface_hub-1.11.0-py3-none-any.whl.metadata (14 kB)
+Collecting tokenizers<1,>=0.13 (from faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl.metadata (7.4 kB)
+Collecting onnxruntime<2,>=1.14 (from faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading onnxruntime-1.23.2-cp310-cp310-win_amd64.whl.metadata (5.3 kB)
+Collecting av>=11 (from faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading av-17.0.0-cp310-cp310-win_amd64.whl.metadata (4.7 kB)
+Requirement already satisfied: setuptools in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from ctranslate2<5,>=4.0->faster-whisper>=1.0.0->-r requirements.txt (line 27)) (82.0.1)
+Collecting coloredlogs (from onnxruntime<2,>=1.14->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: packaging in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from onnxruntime<2,>=1.14->faster-whisper>=1.0.0->-r requirements.txt (line 27)) (26.0)
+Collecting protobuf (from onnxruntime<2,>=1.14->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached protobuf-7.34.1-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Collecting hf-xet<2.0.0,>=1.4.3 (from huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading hf_xet-1.4.3-cp37-abi3-win_amd64.whl.metadata (4.9 kB)
+Collecting httpx<1,>=0.23.0 (from huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting typer (from huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading typer-0.24.1-py3-none-any.whl.metadata (16 kB)
+Collecting anyio (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached anyio-4.13.0-py3-none-any.whl.metadata (4.5 kB)
+Collecting certifi (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached certifi-2026.2.25-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting charset_normalizer<4,>=2 (from requests>=2.31.0->-r requirements.txt (line 30))
+  Using cached charset_normalizer-3.4.7-cp310-cp310-win_amd64.whl.metadata (41 kB)
+Collecting urllib3<3,>=1.26 (from requests>=2.31.0->-r requirements.txt (line 30))
+  Using cached urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+Collecting loguru (from kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading loguru-0.7.3-py3-none-any.whl.metadata (22 kB)
+Collecting misaki>=0.9.4 (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading misaki-0.9.4-py3-none-any.whl.metadata (19 kB)
+Collecting transformers (from kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading transformers-5.5.4-py3-none-any.whl.metadata (32 kB)
+Collecting colorama (from tqdm>=4.66.0->-r requirements.txt (line 39))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting addict (from misaki>=0.9.4->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading addict-2.4.0-py3-none-any.whl.metadata (1.0 kB)
+Collecting regex (from misaki>=0.9.4->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading regex-2026.4.4-cp310-cp310-win_amd64.whl.metadata (41 kB)
+Collecting espeakng-loader (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading espeakng_loader-0.2.4-py3-none-win_amd64.whl.metadata (1.3 kB)
+Collecting num2words (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading num2words-0.5.14-py3-none-any.whl.metadata (13 kB)
+Collecting phonemizer-fork (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading phonemizer_fork-3.3.2-py3-none-any.whl.metadata (48 kB)
+Collecting spacy (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy-3.8.14-cp310-cp310-win_amd64.whl.metadata (28 kB)
+Collecting spacy-curated-transformers (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy_curated_transformers-2.1.2-py2.py3-none-any.whl.metadata (2.8 kB)
+Collecting exceptiongroup>=1.0.2 (from anyio->httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading exceptiongroup-1.3.1-py3-none-any.whl.metadata (6.7 kB)
+Collecting pycparser (from cffi->sounddevice>=0.4.6->-r requirements.txt (line 19))
+  Using cached pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+Collecting humanfriendly>=9.1 (from coloredlogs->onnxruntime<2,>=1.14->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading humanfriendly-10.0-py2.py3-none-any.whl.metadata (9.2 kB)
+Collecting pyreadline3 (from humanfriendly>=9.1->coloredlogs->onnxruntime<2,>=1.14->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading pyreadline3-3.5.4-py3-none-any.whl.metadata (4.7 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in c:\users\hanee\miniconda3\envs\emotive_live\lib\site-packages (from jinja2->torch>=2.2.0->-r requirements.txt (line 7)) (3.0.3)
+Collecting win32-setctime>=1.0.0 (from loguru->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading win32_setctime-1.2.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting contourpy>=1.0.1 (from matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached contourpy-1.3.2-cp310-cp310-win_amd64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached fonttools-4.62.1-cp310-cp310-win_amd64.whl.metadata (119 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached kiwisolver-1.5.0-cp310-cp310-win_amd64.whl.metadata (5.2 kB)
+Collecting pyparsing>=3 (from matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached pyparsing-3.3.2-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil>=2.7 (from matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting six>=1.5 (from python-dateutil>=2.7->matplotlib->mediapipe>=0.10.9->-r requirements.txt (line 12))
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting docopt>=0.6.2 (from num2words->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading docopt-0.6.2.tar.gz (25 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting attrs>=18.1 (from phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting dlinfo (from phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading dlinfo-2.0.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting joblib (from phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Using cached joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting segments (from phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading segments-2.4.0-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting csvw>=1.5.6 (from segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading csvw-3.7.0-py2.py3-none-any.whl.metadata (10 kB)
+Collecting isodate (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+Collecting rfc3986<2 (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading rfc3986-1.5.0-py2.py3-none-any.whl.metadata (6.5 kB)
+Collecting uritemplate>=3.0.0 (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading uritemplate-4.2.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting babel (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Using cached babel-2.18.0-py3-none-any.whl.metadata (2.2 kB)
+Collecting language-tags (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading language_tags-1.2.0-py3-none-any.whl.metadata (2.1 kB)
+Collecting rdflib (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading rdflib-7.6.0-py3-none-any.whl.metadata (12 kB)
+Collecting termcolor (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting jsonschema (from csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema->csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema->csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema->csvw>=1.5.6->segments->phonemizer-fork->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading rpds_py-0.30.0-cp310-cp310-win_amd64.whl.metadata (4.2 kB)
+Collecting spacy-legacy<3.1.0,>=3.0.11 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy_legacy-3.0.12-py2.py3-none-any.whl.metadata (2.8 kB)
+Collecting spacy-loggers<2.0.0,>=1.0.0 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy_loggers-1.0.5-py3-none-any.whl.metadata (23 kB)
+Collecting murmurhash<1.1.0,>=0.28.0 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading murmurhash-1.0.15-cp310-cp310-win_amd64.whl.metadata (2.3 kB)
+Collecting cymem<2.1.0,>=2.0.2 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading cymem-2.0.13-cp310-cp310-win_amd64.whl.metadata (9.9 kB)
+Collecting preshed<3.1.0,>=3.0.2 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading preshed-3.0.13-cp310-cp310-win_amd64.whl.metadata (5.4 kB)
+Collecting thinc<8.4.0,>=8.3.12 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading thinc-8.3.13-cp310-cp310-win_amd64.whl.metadata (15 kB)
+Collecting wasabi<1.2.0,>=0.9.1 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading wasabi-1.1.3-py3-none-any.whl.metadata (28 kB)
+Collecting srsly<3.0.0,>=2.5.3 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading srsly-2.5.3-cp310-cp310-win_amd64.whl.metadata (20 kB)
+Collecting catalogue<2.1.0,>=2.0.6 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading catalogue-2.0.10-py3-none-any.whl.metadata (14 kB)
+Collecting weasel<2.0.0,>=1.0.0 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading weasel-1.0.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting confection<2.0.0,>=1.3.2 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading confection-1.3.3-py3-none-any.whl.metadata (19 kB)
+Collecting pydantic<3.0.0,>=2.0.0 (from spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading pydantic-2.13.1-py3-none-any.whl.metadata (108 kB)
+Collecting annotated-types>=0.6.0 (from pydantic<3.0.0,>=2.0.0->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.46.1 (from pydantic<3.0.0,>=2.0.0->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading pydantic_core-2.46.1-cp310-cp310-win_amd64.whl.metadata (6.7 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic<3.0.0,>=2.0.0->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting blis<1.4.0,>=1.3.0 (from thinc<8.4.0,>=8.3.12->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading blis-1.3.3-cp310-cp310-win_amd64.whl.metadata (7.7 kB)
+Collecting click>=8.2.1 (from typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading click-8.3.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting shellingham>=1.3.0 (from typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=12.3.0 (from typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading annotated_doc-0.0.4-py3-none-any.whl.metadata (6.6 kB)
+Collecting cloudpathlib>=0.7.0 (from weasel<2.0.0,>=1.0.0->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading cloudpathlib-0.23.0-py3-none-any.whl.metadata (16 kB)
+Collecting smart-open>=5.2.1 (from weasel<2.0.0,>=1.0.0->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading smart_open-7.6.0-py3-none-any.whl.metadata (25 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=12.3.0->typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=12.3.0->typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Using cached pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12.3.0->typer->huggingface-hub>=0.21->faster-whisper>=1.0.0->-r requirements.txt (line 27))
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting wrapt (from smart-open>=5.2.1->weasel<2.0.0,>=1.0.0->spacy->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading wrapt-2.1.2-cp310-cp310-win_amd64.whl.metadata (7.6 kB)
+Collecting curated-transformers<3.0.0,>=2.0.0 (from spacy-curated-transformers->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading curated_transformers-2.0.1-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting curated-tokenizers<3.0.0,>=2.0.0 (from spacy-curated-transformers->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading curated_tokenizers-2.0.0-cp310-cp310-win_amd64.whl.metadata (2.0 kB)
+INFO: pip is looking at multiple versions of spacy-curated-transformers to determine which version is compatible with other requirements. This could take a while.
+Collecting spacy-curated-transformers (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy_curated_transformers-2.1.1-py2.py3-none-any.whl.metadata (2.8 kB)
+Collecting spacy (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy-4.0.0.dev3-cp310-cp310-win_amd64.whl.metadata (26 kB)
+Collecting spacy-curated-transformers (from misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading spacy_curated_transformers-2.0.0-py2.py3-none-any.whl.metadata (2.8 kB)
+  Downloading spacy_curated_transformers-0.3.1-py2.py3-none-any.whl.metadata (2.7 kB)
+Collecting curated-transformers<0.2.0,>=0.1.0 (from spacy-curated-transformers->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading curated_transformers-0.1.1-py2.py3-none-any.whl.metadata (965 bytes)
+Collecting curated-tokenizers<0.1.0,>=0.0.9 (from spacy-curated-transformers->misaki[en]>=0.9.4->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading curated_tokenizers-0.0.9-cp310-cp310-win_amd64.whl.metadata (2.0 kB)
+Collecting safetensors>=0.4.3 (from transformers->kokoro>=0.9.2->-r requirements.txt (line 33))
+  Downloading safetensors-0.7.0-cp38-abi3-win_amd64.whl.metadata (4.2 kB)
+Downloading opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl (40.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.2/40.2 MB 4.1 MB/s  0:00:09
+Downloading mediapipe-0.10.33-py3-none-win_amd64.whl (10.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 5.5 MB/s  0:00:01
+Downloading sounddevice-0.5.5-py3-none-win_amd64.whl (365 kB)
+Using cached absl_py-2.4.0-py3-none-any.whl (135 kB)
+Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Downloading PyAudio-0.2.14-cp310-cp310-win_amd64.whl (164 kB)
+Downloading faster_whisper-1.2.1-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 5.5 MB/s  0:00:00
+Downloading ctranslate2-4.7.1-cp310-cp310-win_amd64.whl (18.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.8/18.8 MB 5.9 MB/s  0:00:03
+Using cached pyyaml-6.0.3-cp310-cp310-win_amd64.whl (158 kB)
+Downloading onnxruntime-1.23.2-cp310-cp310-win_amd64.whl (13.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.5/13.5 MB 4.9 MB/s  0:00:02
+Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.7/2.7 MB 5.5 MB/s  0:00:00
+Downloading huggingface_hub-1.11.0-py3-none-any.whl (645 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 645.5/645.5 kB 6.1 MB/s  0:00:00
+Downloading hf_xet-1.4.3-cp37-abi3-win_amd64.whl (3.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.7/3.7 MB 5.2 MB/s  0:00:00
+Using cached httpx-0.28.1-py3-none-any.whl (73 kB)
+Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+Using cached requests-2.33.1-py3-none-any.whl (64 kB)
+Using cached charset_normalizer-3.4.7-cp310-cp310-win_amd64.whl (159 kB)
+Using cached idna-3.11-py3-none-any.whl (71 kB)
+Using cached urllib3-2.6.3-py3-none-any.whl (131 kB)
+Downloading kokoro-0.9.4-py3-none-any.whl (32 kB)
+Downloading tqdm-4.67.3-py3-none-any.whl (78 kB)
+Downloading av-17.0.0-cp310-cp310-win_amd64.whl (29.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29.0/29.0 MB 5.4 MB/s  0:00:05
+Using cached certifi-2026.2.25-py3-none-any.whl (153 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading misaki-0.9.4-py3-none-any.whl (3.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 4.2 MB/s  0:00:00
+Downloading addict-2.4.0-py3-none-any.whl (3.8 kB)
+Using cached anyio-4.13.0-py3-none-any.whl (114 kB)
+Downloading exceptiongroup-1.3.1-py3-none-any.whl (16 kB)
+Downloading cffi-2.0.0-cp310-cp310-win_amd64.whl (182 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+Downloading espeakng_loader-0.2.4-py3-none-win_amd64.whl (9.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 5.2 MB/s  0:00:01
+Downloading loguru-0.7.3-py3-none-any.whl (61 kB)
+Downloading win32_setctime-1.2.0-py3-none-any.whl (4.1 kB)
+Downloading matplotlib-3.10.8-cp310-cp310-win_amd64.whl (8.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.1/8.1 MB 5.0 MB/s  0:00:01
+Using cached contourpy-1.3.2-cp310-cp310-win_amd64.whl (221 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Using cached fonttools-4.62.1-cp310-cp310-win_amd64.whl (1.6 MB)
+Using cached kiwisolver-1.5.0-cp310-cp310-win_amd64.whl (73 kB)
+Using cached pyparsing-3.3.2-py3-none-any.whl (122 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading num2words-0.5.14-py3-none-any.whl (163 kB)
+Downloading opencv_contrib_python-4.13.0.92-cp37-abi3-win_amd64.whl (46.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.5/46.5 MB 5.3 MB/s  0:00:08
+Downloading phonemizer_fork-3.3.2-py3-none-any.whl (82 kB)
+Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading dlinfo-2.0.0-py3-none-any.whl (3.7 kB)
+Using cached joblib-1.5.3-py3-none-any.whl (309 kB)
+Using cached protobuf-7.34.1-cp310-abi3-win_amd64.whl (437 kB)
+Using cached pycparser-3.0-py3-none-any.whl (48 kB)
+Downloading pyreadline3-3.5.4-py3-none-any.whl (83 kB)
+Downloading regex-2026.4.4-cp310-cp310-win_amd64.whl (278 kB)
+Downloading segments-2.4.0-py2.py3-none-any.whl (16 kB)
+Downloading csvw-3.7.0-py2.py3-none-any.whl (60 kB)
+Downloading rfc3986-1.5.0-py2.py3-none-any.whl (31 kB)
+Downloading uritemplate-4.2.0-py3-none-any.whl (11 kB)
+Using cached babel-2.18.0-py3-none-any.whl (10.2 MB)
+Downloading isodate-0.7.2-py3-none-any.whl (22 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Using cached referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading rpds_py-0.30.0-cp310-cp310-win_amd64.whl (235 kB)
+Downloading language_tags-1.2.0-py3-none-any.whl (213 kB)
+Downloading rdflib-7.6.0-py3-none-any.whl (615 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 615.4/615.4 kB 7.5 MB/s  0:00:00
+Downloading spacy-3.8.14-cp310-cp310-win_amd64.whl (15.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.4/15.4 MB 5.9 MB/s  0:00:02
+Downloading catalogue-2.0.10-py3-none-any.whl (17 kB)
+Downloading confection-1.3.3-py3-none-any.whl (35 kB)
+Downloading cymem-2.0.13-cp310-cp310-win_amd64.whl (40 kB)
+Downloading murmurhash-1.0.15-cp310-cp310-win_amd64.whl (25 kB)
+Downloading preshed-3.0.13-cp310-cp310-win_amd64.whl (121 kB)
+Downloading pydantic-2.13.1-py3-none-any.whl (471 kB)
+Downloading pydantic_core-2.46.1-cp310-cp310-win_amd64.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 2.8 MB/s  0:00:00
+Downloading spacy_legacy-3.0.12-py2.py3-none-any.whl (29 kB)
+Downloading spacy_loggers-1.0.5-py3-none-any.whl (22 kB)
+Downloading srsly-2.5.3-cp310-cp310-win_amd64.whl (651 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 651.7/651.7 kB 1.5 MB/s  0:00:00
+Downloading thinc-8.3.13-cp310-cp310-win_amd64.whl (1.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 2.7 MB/s  0:00:00
+Downloading blis-1.3.3-cp310-cp310-win_amd64.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 3.2 MB/s  0:00:01
+Downloading typer-0.24.1-py3-none-any.whl (56 kB)
+Downloading wasabi-1.1.3-py3-none-any.whl (27 kB)
+Downloading weasel-1.0.0-py3-none-any.whl (50 kB)
+Downloading annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+Downloading annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Downloading click-8.3.2-py3-none-any.whl (108 kB)
+Downloading cloudpathlib-0.23.0-py3-none-any.whl (62 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Using cached pygments-2.20.0-py3-none-any.whl (1.2 MB)
+Downloading markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading smart_open-7.6.0-py3-none-any.whl (64 kB)
+Downloading typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Downloading spacy_curated_transformers-0.3.1-py2.py3-none-any.whl (237 kB)
+Downloading curated_tokenizers-0.0.9-cp310-cp310-win_amd64.whl (730 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 730.9/730.9 kB 3.7 MB/s  0:00:00
+Downloading curated_transformers-0.1.1-py2.py3-none-any.whl (25 kB)
+Downloading termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Downloading transformers-5.5.4-py3-none-any.whl (10.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 4.9 MB/s  0:00:02
+Downloading safetensors-0.7.0-cp38-abi3-win_amd64.whl (341 kB)
+Downloading wrapt-2.1.2-cp310-cp310-win_amd64.whl (60 kB)
+Building wheels for collected packages: docopt
+  Building wheel for docopt (pyproject.toml) ... done
+  Created wheel for docopt: filename=docopt-0.6.2-py2.py3-none-any.whl size=13856 sha256=174b0d7475663cfd2b93303fba0f23898d3442e12d952adbf7dc76b4eab5a226
+  Stored in directory: c:\users\hanee\appdata\local\pip\cache\wheels\fc\ab\d4\5da2067ac95b36618c629a5f93f809425700506f72c9732fac
+Successfully built docopt
+Installing collected packages: rfc3986, pyaudio, language-tags, flatbuffers, docopt, addict, wrapt, win32-setctime, urllib3, uritemplate, typing-inspection, termcolor, spacy-loggers, spacy-legacy, six, shellingham, safetensors, rpds-py, regex, pyyaml, pyreadline3, pyparsing, pygments, pydantic-core, pycparser, protobuf, opencv-python, opencv-contrib-python, num2words, murmurhash, mdurl, kiwisolver, joblib, isodate, idna, hf-xet, h11, fonttools, exceptiongroup, espeakng-loader, dlinfo, cymem, cycler, contourpy, confection, colorama, cloudpathlib, charset_normalizer, certifi, catalogue, blis, babel, av, attrs, annotated-types, annotated-doc, absl-py, wasabi, tqdm, srsly, smart-open, requests, referencing, rdflib, python-dateutil, pydantic, preshed, misaki, markdown-it-py, loguru, humanfriendly, httpcore, curated-tokenizers, ctranslate2, click, cffi, anyio, thinc, sounddevice, rich, matplotlib, jsonschema-specifications, httpx, curated-transformers, coloredlogs, typer, spacy-curated-transformers, onnxruntime, mediapipe, jsonschema, weasel, huggingface-hub, csvw, tokenizers, spacy, segments, transformers, phonemizer-fork, faster-whisper, kokoro
+Successfully installed absl-py-2.4.0 addict-2.4.0 annotated-doc-0.0.4 annotated-types-0.7.0 anyio-4.13.0 attrs-26.1.0 av-17.0.0 babel-2.18.0 blis-1.3.3 catalogue-2.0.10 certifi-2026.2.25 cffi-2.0.0 charset_normalizer-3.4.7 click-8.3.2 cloudpathlib-0.23.0 colorama-0.4.6 coloredlogs-15.0.1 confection-1.3.3 contourpy-1.3.2 csvw-3.7.0 ctranslate2-4.7.1 curated-tokenizers-0.0.9 curated-transformers-0.1.1 cycler-0.12.1 cymem-2.0.13 dlinfo-2.0.0 docopt-0.6.2 espeakng-loader-0.2.4 exceptiongroup-1.3.1 faster-whisper-1.2.1 flatbuffers-25.12.19 fonttools-4.62.1 h11-0.16.0 hf-xet-1.4.3 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-1.11.0 humanfriendly-10.0 idna-3.11 isodate-0.7.2 joblib-1.5.3 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kiwisolver-1.5.0 kokoro-0.9.4 language-tags-1.2.0 loguru-0.7.3 markdown-it-py-4.0.0 matplotlib-3.10.8 mdurl-0.1.2 mediapipe-0.10.33 misaki-0.9.4 murmurhash-1.0.15 num2words-0.5.14 onnxruntime-1.23.2 opencv-contrib-python-4.13.0.92 opencv-python-4.13.0.92 phonemizer-fork-3.3.2 preshed-3.0.13 protobuf-7.34.1 pyaudio-0.2.14 pycparser-3.0 pydantic-2.13.1 pydantic-core-2.46.1 pygments-2.20.0 pyparsing-3.3.2 pyreadline3-3.5.4 python-dateutil-2.9.0.post0 pyyaml-6.0.3 rdflib-7.6.0 referencing-0.37.0 regex-2026.4.4 requests-2.33.1 rfc3986-1.5.0 rich-15.0.0 rpds-py-0.30.0 safetensors-0.7.0 segments-2.4.0 shellingham-1.5.4 six-1.17.0 smart-open-7.6.0 sounddevice-0.5.5 spacy-3.8.14 spacy-curated-transformers-0.3.1 spacy-legacy-3.0.12 spacy-loggers-1.0.5 srsly-2.5.3 termcolor-3.3.0 thinc-8.3.13 tokenizers-0.22.2 tqdm-4.67.3 transformers-5.5.4 typer-0.24.1 typing-inspection-0.4.2 uritemplate-4.2.0 urllib3-2.6.3 wasabi-1.1.3 weasel-1.0.0 win32-setctime-1.2.0 wrapt-2.1.2
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>python -c "import torch; print(f'GPU Ready: {torch.cuda.is_available()}'); print(f'Device: {torch.cuda.get_device_name(0)}')"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\__init__.py", line 2097, in <module>
+    import torch.nn.intrinsic
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\intrinsic\__init__.py", line 1, in <module>
+    from torch.ao.nn.intrinsic import (
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 975, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1074, in get_data
+KeyboardInterrupt
+^C
+(emotive_live) C:\Users\hanee\Project\emotive_live>python -c "import torch; print(f'GPU Ready: {torch.cuda.is_available()}'); print(f'Device: {torch.cuda.get_device_name(0)}')"
+GPU Ready: True
+Device: NVIDIA GeForce RTX 4050 Laptop GPU
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>python src/main.py
+2026-04-17 11:12:05,977 [MainThread] INFO — ============================================================
+2026-04-17 11:12:05,977 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:12:05,977 [MainThread] INFO — ============================================================
+2026-04-17 11:12:05,998 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:12:05,998 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:12:05,998 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:12:05,998 [MainThread] INFO — Vision thread started.
+2026-04-17 11:12:06,012 [MainThread] INFO — Audio thread started.
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torchvision\models\inception.py:43: FutureWarning: The default weight initialization of inception_v3 will be changed in future releases of torchvision. If you wish to keep the old behavior (which leads to long initialization times due to scipy/scipy#11299), please set init_weights=True.
+  warnings.warn(
+C:\Users\hanee\Project\emotive_live\src\vision_thread.py:205: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location=self.device)
+2026-04-17 11:12:08,339 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:12:10,127 [VisionThread] INFO — [Vision] torch.compile() applied.
+2026-04-17 11:12:12,226 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:12:12,226 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:12:12,226 [MainThread] INFO — LLM thread started.
+2026-04-17 11:12:12,233 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:12:12,347 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:12:12,726 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,013 [ThreadPoolExecutor-0_0] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-17 11:12:13,044 [ThreadPoolExecutor-0_0] INFO — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/config.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,063 [ThreadPoolExecutor-0_2] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-17 11:12:13,076 [ThreadPoolExecutor-0_0] INFO — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/config.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,076 [ThreadPoolExecutor-0_1] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/model.bin "HTTP/1.1 302 Found"
+2026-04-17 11:12:13,076 [ThreadPoolExecutor-0_3] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-17 11:12:13,092 [ThreadPoolExecutor-0_3] WARNING — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-17 11:12:13,092 [ThreadPoolExecutor-0_2] INFO — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,118 [ThreadPoolExecutor-0_3] INFO — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/vocabulary.txt "HTTP/1.1 200 OK"
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\huggingface_hub\file_download.py:138: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\hanee\.cache\huggingface\hub\models--Systran--faster-whisper-tiny.en. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+2026-04-17 11:12:13,142 [ThreadPoolExecutor-0_2] INFO — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,166 [ThreadPoolExecutor-0_3] INFO — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,476 [VisionThread] INFO — generated new fontManager
+Exception in thread VisionThread:
+Traceback (most recent call last):
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\hanee\Project\emotive_live\src\vision_thread.py", line 243, in run
+    backend, detector = load_face_detector(self.cfg.get("detector", "mediapipe"))
+  File "C:\Users\hanee\Project\emotive_live\src\vision_thread.py", line 148, in load_face_detector
+    detector = mp.solutions.face_detection.FaceDetection(
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2026-04-17 11:12:13,890 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:12:13,906 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:12:14,616 [ThreadPoolExecutor-0_1] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/xet-read-token/0d3d19a32d3338f10357c0889762bd8d64bbdeba "HTTP/1.1 200 OK"
+2026-04-17 11:12:18,901 [MainThread] WARNING — Thread AudioThread did not stop cleanly.
+2026-04-17 11:12:18,901 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>python src/main.py
+2026-04-17 11:13:19,233 [MainThread] INFO — ============================================================
+2026-04-17 11:13:19,233 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:13:19,233 [MainThread] INFO — ============================================================
+2026-04-17 11:13:19,265 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:13:19,265 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:13:19,265 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:13:19,265 [MainThread] INFO — Vision thread started.
+2026-04-17 11:13:19,265 [MainThread] INFO — Audio thread started.
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torchvision\models\inception.py:43: FutureWarning: The default weight initialization of inception_v3 will be changed in future releases of torchvision. If you wish to keep the old behavior (which leads to long initialization times due to scipy/scipy#11299), please set init_weights=True.
+  warnings.warn(
+C:\Users\hanee\Project\emotive_live\src\vision_thread.py:205: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location=self.device)
+2026-04-17 11:13:20,630 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:13:22,012 [VisionThread] INFO — [Vision] torch.compile() applied.
+Exception in thread VisionThread:
+Traceback (most recent call last):
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\hanee\Project\emotive_live\src\vision_thread.py", line 243, in run
+    backend, detector = load_face_detector(self.cfg.get("detector", "mediapipe"))
+  File "C:\Users\hanee\Project\emotive_live\src\vision_thread.py", line 148, in load_face_detector
+    detector = mp.solutions.face_detection.FaceDetection(
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2026-04-17 11:13:23,393 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:13:23,393 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:13:23,393 [MainThread] INFO — LLM thread started.
+2026-04-17 11:13:23,393 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:13:23,425 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:13:23,600 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:13:23,663 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:13:23,807 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:13:24,140 [AudioThread] INFO — [Audio] Whisper loaded.
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\hub.py:330: UserWarning: You are about to download and run code from an untrusted repository. In a future release, this won't be allowed. To add the repository to your trusted list, change the command to {calling_fn}(..., trust_repo=False) and a command prompt will appear asking for an explicit confirmation of trust, or load(..., trust_repo=True), which will assume that the prompt is to be answered with 'yes'. You can also use load(..., trust_repo='check') which will only prompt for confirmation if the repo is not already trusted. This will eventually be the default behaviour
+  warnings.warn(
+2026-04-17 11:13:28,604 [MainThread] WARNING — Thread AudioThread did not stop cleanly.
+2026-04-17 11:13:28,604 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>pip install kokoro>=0.9.2 soundfile
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>python -c "import torch; torch.hub.load('snakers4/silero-vad', 'silero_vad', trust_repo=True)"
+Downloading: "https://github.com/snakers4/silero-vad/zipball/master" to C:\Users\hanee/.cache\torch\hub\master.zip
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>python src/main.py
+2026-04-17 11:22:49,478 [MainThread] INFO — ============================================================
+2026-04-17 11:22:49,478 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:22:49,478 [MainThread] INFO — ============================================================
+2026-04-17 11:22:49,500 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:22:49,500 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:22:49,500 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:22:49,500 [MainThread] INFO — Vision thread started.
+2026-04-17 11:22:49,510 [MainThread] INFO — Audio thread started.
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torchvision\models\inception.py:43: FutureWarning: The default weight initialization of inception_v3 will be changed in future releases of torchvision. If you wish to keep the old behavior (which leads to long initialization times due to scipy/scipy#11299), please set init_weights=True.
+  warnings.warn(
+C:\Users\hanee\Project\emotive_live\src\vision_thread.py:205: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location=self.device)
+2026-04-17 11:22:50,765 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:22:52,116 [VisionThread] INFO — [Vision] torch.compile() applied.
+2026-04-17 11:22:52,767 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-17 11:22:53,099 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:22:53,099 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:22:53,099 [MainThread] INFO — LLM thread started.
+2026-04-17 11:22:53,099 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:22:53,130 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:22:53,496 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:22:53,830 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-17 11:22:53,883 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-17 11:22:54,319 [AudioThread] INFO — [Audio] Microphone open. Listening...
+Exception in thread AudioThread:
+Traceback (most recent call last):
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\hanee\Project\emotive_live\src\audio_thread.py", line 120, in run
+    speech_prob = vad_model(tensor, SAMPLE_RATE).item()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+torch.jit.Error: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File "code/__torch__/vad/model/vad_annotator.py", line 124, in forward
+    _21 = torch.gt(torch.div(sr1, (torch.size(x3))[1]), 31.25)
+    if _21:
+      ops.prim.RaiseException("Input audio chunk is too short", "builtins.ValueError")
+      ~~~~~~~~~~~~~~~~~~~~~~~ <--- HERE
+    else:
+      pass
+
+Traceback of TorchScript, original code (most recent call last):
+  File "/home/keras/notebook/nvme1/adamnsandle/silero-models-research/vad/model/vad_annotator.py", line 675, in forward
+
+        if sr / x.shape[1] > 31.25:
+            raise ValueError("Input audio chunk is too short")
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ <--- HERE
+
+        return x, sr
+builtins.ValueError: Input audio chunk is too short
+
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py:167: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+Exception in thread VisionThread:
+Traceback (most recent call last):
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\output_graph.py", line 1446, in _call_user_compiler
+    compiled_fn = compiler_fn(gm, self.example_inputs())
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\repro\after_dynamo.py", line 129, in __call__
+    compiled_gm = compiler_fn(gm, example_inputs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\__init__.py", line 2234, in __call__
+    return compile_fx(model_, inputs_, config_patches=self.config)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 1253, in compile_fx
+    return compile_fx(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 1521, in compile_fx
+    return aot_autograd(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\backends\common.py", line 72, in __call__
+    cg = aot_module_simplified(gm, example_inputs, **self.kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_functorch\aot_autograd.py", line 1071, in aot_module_simplified
+    compiled_fn = dispatch_and_compile()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_functorch\aot_autograd.py", line 1056, in dispatch_and_compile
+    compiled_fn, _ = create_aot_dispatcher_function(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_functorch\aot_autograd.py", line 522, in create_aot_dispatcher_function
+    return _create_aot_dispatcher_function(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_functorch\aot_autograd.py", line 759, in _create_aot_dispatcher_function
+    compiled_fn, fw_metadata = compiler_fn(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_functorch\_aot_autograd\jit_compile_runtime_wrappers.py", line 179, in aot_dispatch_base
+    compiled_fw = compiler(fw_module, updated_flat_args)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 1350, in fw_compiler_base
+    return _fw_compiler_base(model, example_inputs, is_inference)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 1421, in _fw_compiler_base
+    return inner_compile(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 475, in compile_fx_inner
+    return wrap_compiler_debug(_compile_fx_inner, compiler_name="inductor")(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\repro\after_aot.py", line 85, in debug_wrapper
+    inner_compiled_fn = compiler_fn(gm, example_inputs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 661, in _compile_fx_inner
+    compiled_graph = FxGraphCache.load(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\codecache.py", line 1334, in load
+    compiled_graph = compile_fx_fn(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 570, in codegen_and_compile
+    compiled_graph = fx_codegen_and_compile(gm, example_inputs, **fx_kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\compile_fx.py", line 878, in fx_codegen_and_compile
+    compiled_fn = graph.compile_to_fn()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\graph.py", line 1913, in compile_to_fn
+    return self.compile_to_module().call
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\graph.py", line 1839, in compile_to_module
+    return self._compile_to_module()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\graph.py", line 1845, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\graph.py", line 1780, in codegen
+    self.scheduler = Scheduler(self.operations)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 1731, in __init__
+    self._init(nodes)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 1749, in _init
+    self.nodes = [self.create_scheduler_node(n) for n in nodes]
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 1749, in <listcomp>
+    self.nodes = [self.create_scheduler_node(n) for n in nodes]
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 1856, in create_scheduler_node
+    return SchedulerNode(self, node)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 833, in __init__
+    self._compute_attrs()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 846, in _compute_attrs
+    group_fn = self.scheduler.get_backend(self.node.get_device()).group_fn
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 3360, in get_backend
+    self.backends[device] = self.create_backend(device)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_inductor\scheduler.py", line 3352, in create_backend
+    raise RuntimeError(
+RuntimeError: Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at https://github.com/openai/triton
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\hanee\Project\emotive_live\src\vision_thread.py", line 294, in run
+    label, conf, probs = self._infer(roi, model)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\hanee\Project\emotive_live\src\vision_thread.py", line 236, in _infer
+    logits = model(tensor)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\eval_frame.py", line 465, in _fn
+    return fn(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 1269, in __call__
+    return self._torchdynamo_orig_callable(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 1064, in __call__
+    result = self._inner_convert(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 526, in __call__
+    return _compile(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 924, in _compile
+    guarded_code = compile_inner(code, one_graph, hooks, transform)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 666, in compile_inner
+    return _compile_inner(code, one_graph, hooks, transform)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_utils_internal.py", line 87, in wrapper_function
+    return function(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 699, in _compile_inner
+    out_code = transform_code_object(code, transform)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\bytecode_transformation.py", line 1322, in transform_code_object
+    transformations(instructions, code_options)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 219, in _fn
+    return fn(*args, **kwargs)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\convert_frame.py", line 634, in transform
+    tracer.run()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\symbolic_convert.py", line 2796, in run
+    super().run()
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\symbolic_convert.py", line 983, in run
+    while self.step():
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\symbolic_convert.py", line 895, in step
+    self.dispatch_table[inst.opcode](self, inst)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\symbolic_convert.py", line 2987, in RETURN_VALUE
+    self._return(inst)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\symbolic_convert.py", line 2972, in _return
+    self.output.compile_subgraph(
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\output_graph.py", line 1117, in compile_subgraph
+    self.compile_and_call_fx_graph(tx, list(reversed(stack_values)), root)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\output_graph.py", line 1369, in compile_and_call_fx_graph
+    compiled_fn = self.call_user_compiler(gm)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\output_graph.py", line 1416, in call_user_compiler
+    return self._call_user_compiler(gm)
+  File "C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torch\_dynamo\output_graph.py", line 1465, in _call_user_compiler
+    raise BackendCompilerFailed(self.compiler_fn, e) from e
+torch._dynamo.exc.BackendCompilerFailed: backend='inductor' raised:
+RuntimeError: Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at https://github.com/openai/triton
+
+Set TORCH_LOGS="+dynamo" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+
+2026-04-17 11:23:21,783 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:23:21,832 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:23:21,832 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>python src/main.py
+2026-04-17 11:34:19,525 [MainThread] INFO — ============================================================
+2026-04-17 11:34:19,525 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:34:19,525 [MainThread] INFO — ============================================================
+2026-04-17 11:34:19,545 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:34:19,545 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:34:19,545 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:34:19,545 [MainThread] INFO — Vision thread started.
+2026-04-17 11:34:19,545 [MainThread] INFO — Audio thread started.
+C:\Users\hanee\miniconda3\envs\emotive_live\lib\site-packages\torchvision\models\inception.py:43: FutureWarning: The default weight initialization of inception_v3 will be changed in future releases of torchvision. If you wish to keep the old behavior (which leads to long initialization times due to scipy/scipy#11299), please set init_weights=True.
+  warnings.warn(
+C:\Users\hanee\Project\emotive_live\src\vision_thread.py:205: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location=self.device)
+2026-04-17 11:34:20,740 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:34:20,841 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-17 11:34:21,696 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-17 11:34:22,091 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:34:22,091 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:34:22,095 [MainThread] INFO — LLM thread started.
+2026-04-17 11:34:22,095 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:34:22,123 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:34:22,304 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-17 11:34:22,483 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:34:22,739 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-17 11:34:23,293 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-17 11:34:24,875 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:34:49,891 [AudioThread] INFO — [Audio] Transcribing 0.6s of audio...
+2026-04-17 11:34:49,892 [AudioThread] INFO — Processing audio with duration 00:00.630
+2026-04-17 11:34:49,984 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-17 11:34:50,370 [AudioThread] INFO — [Audio] STT result (0.48s): 'Hello.'
+2026-04-17 11:34:50,415 [LLMThread] INFO — [LLM] User: 'Hello.' | Emotion: Disgust (100%)
+2026-04-17 11:34:52,458 [LLMThread] ERROR — [LLM] Unexpected error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-17 11:34:54,179 [VisionThread] INFO — [Vision] Emotion → Neutral (100.0%)
+2026-04-17 11:34:58,175 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:35:02,253 [AudioThread] INFO — [Audio] Transcribing 0.6s of audio...
+2026-04-17 11:35:02,254 [AudioThread] INFO — Processing audio with duration 00:00.630
+2026-04-17 11:35:02,258 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-17 11:35:02,444 [AudioThread] INFO — [Audio] STT result (0.19s): 'Hello.'
+2026-04-17 11:35:15,907 [AudioThread] INFO — [Audio] Transcribing 1.6s of audio...
+2026-04-17 11:35:15,908 [AudioThread] INFO — Processing audio with duration 00:01.560
+2026-04-17 11:35:15,916 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-17 11:35:16,151 [AudioThread] INFO — [Audio] STT result (0.24s): 'Hello for you.'
+2026-04-17 11:35:16,157 [LLMThread] INFO — [LLM] User: 'Hello for you.' | Emotion: Disgust (100%)
+2026-04-17 11:35:17,938 [VisionThread] INFO — [Vision] Emotion → Neutral (100.0%)
+2026-04-17 11:35:18,189 [LLMThread] ERROR — [LLM] Unexpected error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-17 11:35:20,359 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:35:31,925 [VisionThread] INFO — [Vision] Emotion → Neutral (100.0%)
+2026-04-17 11:35:32,577 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:35:41,089 [MainThread] INFO — Shutdown signal received. Stopping...
+2026-04-17 11:35:41,118 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:35:41,213 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:35:41,230 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-17 11:35:41,651 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-17 11:35:41,661 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+
+(emotive_live) C:\Users\hanee\Project\emotive_live>

@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────────
+#  Emotive-Live Configuration
+#  Edit this file to tune the pipeline without touching source code.
+# ─────────────────────────────────────────────────────────────────
+
+vision:
+  # EA-Net checkpoint path (place your trained .pth file here)
+  model_path: "models/ea_net_best.pth"
+  # Input resolution expected by EA-Net (FER2013 standard = 48x48 grayscale)
+  input_size: 48
+  # Inference FPS target (throttle to reduce GPU pressure)
+  target_fps: 8
+  # Confidence threshold — only update emotion if above this
+  confidence_threshold: 0.45
+  # Smoothing window: rolling mode over N frames (reduces jitter)
+  smoothing_frames: 5
+  # Face detector: "mediapipe" (recommended) or "haar"
+  detector: "mediapipe"
+
+audio:
+  # VAD model: "silero" (accurate) or "webrtc" (fast, needs webrtcvad)
+  vad_backend: "silero"
+  # VAD aggressiveness 0-3 (webrtc only)
+  vad_aggressiveness: 2
+  # Minimum speech duration in seconds before STT fires
+  min_speech_duration: 0.6
+  # Silence duration that ends an utterance
+  silence_duration: 1.0
+  # Sample rate (Whisper expects 16kHz)
+  sample_rate: 16000
+  # Whisper model size: tiny.en | base.en | small.en
+  whisper_model: "tiny.en"
+  # Whisper compute type for RTX 4050: int8 (fast, low VRAM)
+  whisper_compute_type: "int8"
+  # Whisper device: "cuda" or "cpu"
+  whisper_device: "cuda"
+
+llm:
+  # Ollama model tag — pull with: ollama pull mistral:7b-instruct-q4_K_M
+  model: "mistral:latest"
+  # Ollama base URL
+  base_url: "http://localhost:11434"
+  # Streaming: true for real-time token output
+  stream: true
+  # Max tokens per response
+  max_tokens: 512
+  # Temperature (0.7 = balanced creativity)
+  temperature: 0.7
+  # System prompt template — {emotion} and {confidence} are injected at runtime
+  system_prompt_template: |
+    You are Emotive, a warm and empathetic AI assistant.
+    You are having a real-time voice conversation.
+
+    CURRENT USER EMOTIONAL STATE (detected by facial analysis):
+    - Emotion: {emotion}
+    - Confidence: {confidence:.0%}
+
+    BEHAVIORAL GUIDELINES based on detected emotion:
+    - happy/surprise: Be enthusiastic, match their energy, elaborate freely.
+    - sad/fear: Be gentle, validating, and supportive. Shorter responses.
+    - angry/disgust: Be calm, measured, and de-escalating. Avoid controversy.
+    - neutral: Be natural, helpful, and conversational.
+
+    Always respond concisely (2-4 sentences) since your output becomes speech.
+    Do NOT mention that you are analyzing emotions unless the user asks.
+    Respond only to the user's words; the emotional context is background awareness.
+
+tts:
+  # Kokoro voice model (download separately)
+  # Options: "af_bella" | "af_sarah" | "am_adam" | "bf_emma" | "bm_george"
+  voice: "af_bella"
+  # TTS speed (1.0 = normal)
+  speed: 1.1
+  # Output sample rate
+  sample_rate: 24000
+
+logging:
+  level: "INFO"
+  log_file: "logs/emotive_live.log"
+  # Show emotion overlay on webcam window
+  show_webcam_overlay: true

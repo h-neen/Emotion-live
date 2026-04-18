@@ -1,0 +1,297 @@
+2026-04-17 11:12:05,977 [MainThread] INFO — ============================================================
+2026-04-17 11:12:05,977 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:12:05,977 [MainThread] INFO — ============================================================
+2026-04-17 11:12:05,998 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:12:05,998 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:12:05,998 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:12:05,998 [MainThread] INFO — Vision thread started.
+2026-04-17 11:12:06,012 [MainThread] INFO — Audio thread started.
+2026-04-17 11:12:08,339 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:12:10,127 [VisionThread] INFO — [Vision] torch.compile() applied.
+2026-04-17 11:12:12,226 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:12:12,226 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:12:12,226 [MainThread] INFO — LLM thread started.
+2026-04-17 11:12:12,233 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:12:12,347 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:12:12,726 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,013 [ThreadPoolExecutor-0_0] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-17 11:12:13,044 [ThreadPoolExecutor-0_0] INFO — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/config.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,063 [ThreadPoolExecutor-0_2] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-17 11:12:13,076 [ThreadPoolExecutor-0_0] INFO — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/config.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,076 [ThreadPoolExecutor-0_1] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/model.bin "HTTP/1.1 302 Found"
+2026-04-17 11:12:13,076 [ThreadPoolExecutor-0_3] INFO — HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny.en/resolve/0d3d19a32d3338f10357c0889762bd8d64bbdeba/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-04-17 11:12:13,092 [ThreadPoolExecutor-0_3] WARNING — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-17 11:12:13,092 [ThreadPoolExecutor-0_2] INFO — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,118 [ThreadPoolExecutor-0_3] INFO — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,142 [ThreadPoolExecutor-0_2] INFO — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,166 [ThreadPoolExecutor-0_3] INFO — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny.en/0d3d19a32d3338f10357c0889762bd8d64bbdeba/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-17 11:12:13,476 [VisionThread] INFO — generated new fontManager
+2026-04-17 11:12:13,890 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:12:13,906 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:12:14,616 [ThreadPoolExecutor-0_1] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/xet-read-token/0d3d19a32d3338f10357c0889762bd8d64bbdeba "HTTP/1.1 200 OK"
+2026-04-17 11:12:18,901 [MainThread] WARNING — Thread AudioThread did not stop cleanly.
+2026-04-17 11:12:18,901 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-17 11:13:19,233 [MainThread] INFO — ============================================================
+2026-04-17 11:13:19,233 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:13:19,233 [MainThread] INFO — ============================================================
+2026-04-17 11:13:19,265 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:13:19,265 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:13:19,265 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:13:19,265 [MainThread] INFO — Vision thread started.
+2026-04-17 11:13:19,265 [MainThread] INFO — Audio thread started.
+2026-04-17 11:13:20,630 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:13:22,012 [VisionThread] INFO — [Vision] torch.compile() applied.
+2026-04-17 11:13:23,393 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:13:23,393 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:13:23,393 [MainThread] INFO — LLM thread started.
+2026-04-17 11:13:23,393 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:13:23,425 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:13:23,600 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:13:23,663 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:13:23,807 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:13:24,140 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-17 11:13:28,604 [MainThread] WARNING — Thread AudioThread did not stop cleanly.
+2026-04-17 11:13:28,604 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-17 11:22:49,478 [MainThread] INFO — ============================================================
+2026-04-17 11:22:49,478 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:22:49,478 [MainThread] INFO — ============================================================
+2026-04-17 11:22:49,500 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:22:49,500 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:22:49,500 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:22:49,500 [MainThread] INFO — Vision thread started.
+2026-04-17 11:22:49,510 [MainThread] INFO — Audio thread started.
+2026-04-17 11:22:50,765 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:22:52,116 [VisionThread] INFO — [Vision] torch.compile() applied.
+2026-04-17 11:22:52,767 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-17 11:22:53,099 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:22:53,099 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:22:53,099 [MainThread] INFO — LLM thread started.
+2026-04-17 11:22:53,099 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:22:53,130 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:22:53,496 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:22:53,830 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-17 11:22:53,883 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-17 11:22:54,319 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-17 11:23:21,783 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:23:21,832 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:23:21,832 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-17 11:34:19,525 [MainThread] INFO — ============================================================
+2026-04-17 11:34:19,525 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 11:34:19,525 [MainThread] INFO — ============================================================
+2026-04-17 11:34:19,545 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 11:34:19,545 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 11:34:19,545 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 11:34:19,545 [MainThread] INFO — Vision thread started.
+2026-04-17 11:34:19,545 [MainThread] INFO — Audio thread started.
+2026-04-17 11:34:20,740 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 11:34:20,841 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-17 11:34:21,696 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-17 11:34:22,091 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 11:34:22,091 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 11:34:22,095 [MainThread] INFO — LLM thread started.
+2026-04-17 11:34:22,095 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 11:34:22,123 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 11:34:22,304 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-17 11:34:22,483 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 11:34:22,739 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-17 11:34:23,293 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-17 11:34:24,875 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:34:49,891 [AudioThread] INFO — [Audio] Transcribing 0.6s of audio...
+2026-04-17 11:34:49,892 [AudioThread] INFO — Processing audio with duration 00:00.630
+2026-04-17 11:34:49,984 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-17 11:34:50,370 [AudioThread] INFO — [Audio] STT result (0.48s): 'Hello.'
+2026-04-17 11:34:50,415 [LLMThread] INFO — [LLM] User: 'Hello.' | Emotion: Disgust (100%)
+2026-04-17 11:34:52,458 [LLMThread] ERROR — [LLM] Unexpected error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-17 11:34:54,179 [VisionThread] INFO — [Vision] Emotion → Neutral (100.0%)
+2026-04-17 11:34:58,175 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:35:02,253 [AudioThread] INFO — [Audio] Transcribing 0.6s of audio...
+2026-04-17 11:35:02,254 [AudioThread] INFO — Processing audio with duration 00:00.630
+2026-04-17 11:35:02,258 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-17 11:35:02,444 [AudioThread] INFO — [Audio] STT result (0.19s): 'Hello.'
+2026-04-17 11:35:15,907 [AudioThread] INFO — [Audio] Transcribing 1.6s of audio...
+2026-04-17 11:35:15,908 [AudioThread] INFO — Processing audio with duration 00:01.560
+2026-04-17 11:35:15,916 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-17 11:35:16,151 [AudioThread] INFO — [Audio] STT result (0.24s): 'Hello for you.'
+2026-04-17 11:35:16,157 [LLMThread] INFO — [LLM] User: 'Hello for you.' | Emotion: Disgust (100%)
+2026-04-17 11:35:17,938 [VisionThread] INFO — [Vision] Emotion → Neutral (100.0%)
+2026-04-17 11:35:18,189 [LLMThread] ERROR — [LLM] Unexpected error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-17 11:35:20,359 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:35:31,925 [VisionThread] INFO — [Vision] Emotion → Neutral (100.0%)
+2026-04-17 11:35:32,577 [VisionThread] INFO — [Vision] Emotion → Disgust (100.0%)
+2026-04-17 11:35:41,089 [MainThread] INFO — Shutdown signal received. Stopping...
+2026-04-17 11:35:41,118 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 11:35:41,213 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 11:35:41,230 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-17 11:35:41,651 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-17 11:35:41,661 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-17 14:14:55,933 [MainThread] INFO — ============================================================
+2026-04-17 14:14:55,934 [MainThread] INFO —   Emotive-Live starting up
+2026-04-17 14:14:55,934 [MainThread] INFO — ============================================================
+2026-04-17 14:14:55,960 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-17 14:14:55,960 [MainThread] INFO — [Vision] Device: cuda
+2026-04-17 14:14:55,960 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-17 14:14:55,960 [MainThread] INFO — Vision thread started.
+2026-04-17 14:14:55,964 [MainThread] INFO — Audio thread started.
+2026-04-17 14:14:57,617 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-17 14:14:57,771 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-17 14:14:58,651 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-17 14:14:59,353 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-17 14:14:59,448 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-17 14:14:59,448 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-17 14:14:59,450 [MainThread] INFO — LLM thread started.
+2026-04-17 14:14:59,450 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-17 14:14:59,474 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-17 14:14:59,985 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-17 14:15:00,361 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-17 14:15:40,006 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-17 14:15:40,132 [MainThread] INFO — Waiting for threads to finish...
+2026-04-17 14:15:40,537 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-17 14:15:40,542 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-18 17:09:53,328 [MainThread] INFO — ============================================================
+2026-04-18 17:09:53,330 [MainThread] INFO —   Emotive-Live starting up
+2026-04-18 17:09:53,330 [MainThread] INFO — ============================================================
+2026-04-18 17:09:53,383 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-18 17:09:53,383 [MainThread] INFO — [Vision] Device: cuda
+2026-04-18 17:09:53,383 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-18 17:09:53,383 [MainThread] INFO — Vision thread started.
+2026-04-18 17:09:53,383 [MainThread] INFO — Audio thread started.
+2026-04-18 17:09:54,749 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-18 17:09:54,841 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-18 17:09:55,531 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-18 17:09:56,041 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-18 17:09:56,500 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-18 17:09:56,503 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-18 17:09:56,503 [MainThread] INFO — LLM thread started.
+2026-04-18 17:09:56,503 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-18 17:09:56,536 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-18 17:09:56,897 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-18 17:09:57,660 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-18 17:10:30,908 [AudioThread] INFO — [Audio] Transcribing 1.0s of audio...
+2026-04-18 17:10:30,908 [AudioThread] INFO — Processing audio with duration 00:01.020
+2026-04-18 17:10:31,098 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-18 17:10:31,646 [AudioThread] INFO — [Audio] STT result (0.74s): 'And my order proof.'
+2026-04-18 17:10:31,652 [LLMThread] INFO — [LLM] User: 'And my order proof.' | Emotion: Neutral (0%)
+2026-04-18 17:10:35,688 [LLMThread] ERROR — [LLM] Cannot connect to Ollama. Is it running? Run: ollama serve
+2026-04-18 17:10:35,688 [LLMThread] INFO — [LLM] Response complete (48 chars).
+2026-04-18 17:10:46,982 [MainThread] INFO — Waiting for threads to finish...
+2026-04-18 17:10:47,001 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-18 17:10:47,077 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-18 17:10:47,414 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-18 17:10:47,426 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-18 17:11:41,380 [MainThread] INFO — ============================================================
+2026-04-18 17:11:41,380 [MainThread] INFO —   Emotive-Live starting up
+2026-04-18 17:11:41,380 [MainThread] INFO — ============================================================
+2026-04-18 17:11:41,398 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-18 17:11:41,398 [MainThread] INFO — [Vision] Device: cuda
+2026-04-18 17:11:41,398 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-18 17:11:41,398 [MainThread] INFO — Vision thread started.
+2026-04-18 17:11:41,401 [MainThread] INFO — Audio thread started.
+2026-04-18 17:11:42,219 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-18 17:11:42,288 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-18 17:11:42,814 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-18 17:11:43,219 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-18 17:11:43,219 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-18 17:11:43,219 [MainThread] INFO — LLM thread started.
+2026-04-18 17:11:43,219 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-18 17:11:43,233 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-18 17:11:43,270 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-18 17:11:43,460 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-18 17:11:43,646 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-18 17:11:55,106 [AudioThread] INFO — [Audio] Transcribing 1.2s of audio...
+2026-04-18 17:11:55,106 [AudioThread] INFO — Processing audio with duration 00:01.170
+2026-04-18 17:11:55,172 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-18 17:11:55,557 [AudioThread] INFO — [Audio] STT result (0.45s): 'Hello, am I out of this?'
+2026-04-18 17:11:55,563 [LLMThread] INFO — [LLM] User: 'Hello, am I out of this?' | Emotion: Neutral (0%)
+2026-04-18 17:11:57,593 [LLMThread] ERROR — [LLM] Unexpected error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-18 17:12:08,362 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-18 17:12:08,442 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-18 17:12:08,530 [MainThread] INFO — Waiting for threads to finish...
+2026-04-18 17:12:08,865 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-18 17:12:08,875 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-18 17:25:01,901 [MainThread] INFO — ============================================================
+2026-04-18 17:25:01,901 [MainThread] INFO —   Emotive-Live starting up
+2026-04-18 17:25:01,901 [MainThread] INFO — ============================================================
+2026-04-18 17:25:01,919 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-18 17:25:01,919 [MainThread] INFO — [Vision] Device: cuda
+2026-04-18 17:25:01,919 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-18 17:25:01,919 [MainThread] INFO — Vision thread started.
+2026-04-18 17:25:01,919 [MainThread] INFO — Audio thread started.
+2026-04-18 17:25:02,840 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-18 17:25:02,915 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-18 17:25:03,464 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-18 17:25:03,841 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-18 17:25:03,852 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-18 17:25:03,852 [MainThread] INFO — LLM thread started.
+2026-04-18 17:25:03,852 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-18 17:25:03,859 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-18 17:25:03,912 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-18 17:25:04,395 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-18 17:25:04,604 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-18 17:25:05,166 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-18 17:25:59,750 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-18 17:25:59,840 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-18 17:25:59,871 [MainThread] INFO — Waiting for threads to finish...
+2026-04-18 17:26:00,277 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-18 17:26:00,288 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-18 17:26:18,781 [MainThread] INFO — ============================================================
+2026-04-18 17:26:18,784 [MainThread] INFO —   Emotive-Live starting up
+2026-04-18 17:26:18,784 [MainThread] INFO — ============================================================
+2026-04-18 17:26:18,803 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-18 17:26:18,803 [MainThread] INFO — [Vision] Device: cuda
+2026-04-18 17:26:18,803 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-18 17:26:18,803 [MainThread] INFO — Vision thread started.
+2026-04-18 17:26:18,803 [MainThread] INFO — Audio thread started.
+2026-04-18 17:26:19,804 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-18 17:26:19,895 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-18 17:26:20,480 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-18 17:26:20,903 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-18 17:26:21,166 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-18 17:26:21,166 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-18 17:26:21,166 [MainThread] INFO — LLM thread started.
+2026-04-18 17:26:21,176 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-18 17:26:21,213 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-18 17:26:21,896 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-18 17:26:22,481 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-18 17:26:23,348 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-18 17:26:32,182 [AudioThread] INFO — [Audio] Transcribing 1.3s of audio...
+2026-04-18 17:26:32,182 [AudioThread] INFO — Processing audio with duration 00:01.320
+2026-04-18 17:26:32,248 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-18 17:26:32,612 [AudioThread] INFO — [Audio] STT result (0.43s): 'Hello, am I audible?'
+2026-04-18 17:26:32,640 [LLMThread] INFO — [LLM] User: 'Hello, am I audible?' | Emotion: Neutral (0%)
+2026-04-18 17:26:35,900 [LLMThread] INFO — [LLM] Response complete (98 chars).
+2026-04-18 17:27:34,342 [AudioThread] INFO — [Audio] Transcribing 1.1s of audio...
+2026-04-18 17:27:34,342 [AudioThread] INFO — Processing audio with duration 00:01.140
+2026-04-18 17:27:34,344 [AudioThread] INFO — VAD filter removed 00:00.000 of audio
+2026-04-18 17:27:34,656 [AudioThread] INFO — [Audio] STT result (0.31s): 'can not hear you.'
+2026-04-18 17:27:34,679 [LLMThread] INFO — [LLM] User: 'can not hear you.' | Emotion: Neutral (100%)
+2026-04-18 17:27:38,309 [LLMThread] INFO — [LLM] Response complete (206 chars).
+2026-04-18 17:27:54,294 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-18 17:27:54,340 [MainThread] INFO — Waiting for threads to finish...
+2026-04-18 17:27:54,343 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-18 17:27:54,802 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-18 17:27:54,806 [MainThread] INFO — Emotive-Live stopped. Goodbye.
+2026-04-18 17:32:54,393 [MainThread] INFO — ============================================================
+2026-04-18 17:32:54,393 [MainThread] INFO —   Emotive-Live starting up
+2026-04-18 17:32:54,393 [MainThread] INFO — ============================================================
+2026-04-18 17:32:54,418 [MainThread] INFO — GPU: NVIDIA GeForce RTX 4050 Laptop GPU | VRAM: 6.4 GB
+2026-04-18 17:32:54,418 [MainThread] INFO — [Vision] Device: cuda
+2026-04-18 17:32:54,418 [VisionThread] INFO — [Vision] Loading EA-Net from models\ea_net_best.pth ...
+2026-04-18 17:32:54,418 [MainThread] INFO — Vision thread started.
+2026-04-18 17:32:54,418 [MainThread] INFO — Audio thread started.
+2026-04-18 17:32:55,293 [VisionThread] INFO — [Vision] Checkpoint loaded successfully.
+2026-04-18 17:32:55,372 [VisionThread] INFO — [Vision] torch.compile() skipped for Windows compatibility.
+2026-04-18 17:32:55,949 [VisionThread] WARNING — mediapipe error (module 'mediapipe' has no attribute 'solutions'); falling back to Haar cascade.
+2026-04-18 17:32:56,306 [MainThread] WARNING — [TTS] kokoro not installed. TTS will print text only.
+2026-04-18 17:32:56,306 [LLMThread] INFO — [LLM] Thread started. Waiting for user input...
+2026-04-18 17:32:56,306 [MainThread] INFO — LLM thread started.
+2026-04-18 17:32:56,306 [MainThread] INFO — All threads running. Press Q in the camera window or Ctrl+C to quit.
+2026-04-18 17:32:56,331 [AudioThread] INFO — [Audio] Loading Faster-Whisper (tiny.en, int8) ...
+2026-04-18 17:32:56,416 [VisionThread] INFO — [Vision] Webcam started. Press Q in the overlay window to quit.
+2026-04-18 17:32:56,764 [AudioThread] INFO — HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny.en/revision/main "HTTP/1.1 200 OK"
+2026-04-18 17:32:57,000 [AudioThread] INFO — [Audio] Whisper loaded.
+2026-04-18 17:32:57,448 [AudioThread] INFO — [Audio] Microphone open. Listening...
+2026-04-18 17:33:36,330 [LLMThread] INFO — [LLM] Thread stopped.
+2026-04-18 17:33:36,399 [AudioThread] INFO — [Audio] Thread stopped.
+2026-04-18 17:33:36,494 [MainThread] INFO — Waiting for threads to finish...
+2026-04-18 17:33:36,831 [VisionThread] INFO — [Vision] Thread stopped.
+2026-04-18 17:33:36,835 [MainThread] INFO — Emotive-Live stopped. Goodbye.

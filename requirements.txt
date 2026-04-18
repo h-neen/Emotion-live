@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────────
+#  Emotive-Live — Python Dependencies
+#  Install with: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# ── PyTorch (install CUDA version separately — see README)
+torch>=2.2.0
+torchvision>=0.17.0
+
+# ── Computer Vision
+opencv-python>=4.9.0
+mediapipe>=0.10.9          # Face detection (preferred over Haar)
+
+# ── EA-Net torchvision backbones (EfficientNet, InceptionV3)
+# Already included in torchvision above.
+
+# ── Audio
+pyaudio>=0.2.14
+sounddevice>=0.4.6
+
+# ── VAD
+# Silero VAD is loaded via torch.hub — no pip package needed.
+# Optional WebRTC fallback:
+# webrtcvad>=2.0.10
+
+# ── Speech-to-Text
+faster-whisper>=1.0.0
+
+# ── LLM (Ollama is a standalone binary — see README for install)
+requests>=2.31.0
+
+# ── TTS
+kokoro>=0.9.2
+# kokoro requires espeak-ng on Windows — see README
+
+# ── Config & utilities
+pyyaml>=6.0.1
+numpy>=1.26.0
+tqdm>=4.66.0
